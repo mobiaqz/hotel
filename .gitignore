@@ -8,3 +8,7 @@ Thumbs.db
 
 # اگر از کامپوزر (Composer) استفاده می‌کنی:
 /vendor/
+
+# پوشه‌های حجیم و غیرضروری
+/App/
+/public/Admin/assets/
